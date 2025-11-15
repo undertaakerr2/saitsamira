@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3 месяца спортивной дисциплины - трансформация тела и духа</title>
+    <style>
+        :root {
+            --primary: #3498db;
+            --secondary: #2ecc71;
+            --dark: #2c3e50;
+            --light: #ecf0f1;
+            --accent: #e74c3c;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .intro p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            margin: 3rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background-color: var(--primary);
+        }
+
+        .month {
+            display: flex;
+            justify-content: flex-end;
+            padding-right: 30px;
+            position: relative;
+            margin: 20px 0;
+            width: 50%;
+        }
+
+        .month:nth-child(even) {
+            align-self: flex-end;
+            justify-content: flex-start;
+            padding-left: 30px;
+            padding-right: 0;
+        }
+
+        .month-content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+
+        .month:nth-child(even) .month-content {
+            background-color: var(--light);
+        }
+
+        .month::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background-color: var(--secondary);
+            border-radius: 50%;
+            top: 20px;
+        }
+
+        .month:nth-child(odd)::after {
+            right: -10px;
+        }
+
+        .month:nth-child(even)::after {
+            left: -10px;
+        }
+
+        .training-plan {
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin: 2rem 0;
+        }
+
+        .week {
+            margin-bottom: 2rem;
+            border-left: 4px solid var(--primary);
+            padding-left: 1rem;
+        }
+
+        .week h3 {
+            color: var(--dark);
+        }
+
+        .day {
+            margin: 1rem 0;
+            padding: 1rem;
+            background-color: var(--light);
+            border-radius: 5px;
+        }
+
+        .day h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .results {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .result-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .result-card i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .month {
+                width: 100%;
+                padding-left: 50px;
+                padding-right: 0;
+            }
+
+            .month:nth-child(even) {
+                align-self: flex-start;
+                padding-left: 50px;
+            }
+
+            .month:nth-child(odd)::after,
+            .month:nth-child(even)::after {
+                left: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>3 месяца спортивной дисциплины</h1>
+            <p>Что происходит с человеком за 3 месяца спортивной дисциплины</p>
+            <p><p>
+        </div>
+    </header>
+
+    <section class="container intro">
+        <h2>Что происходит с человеком за 3 месяца регулярных тренировок?</h2>
+        <p>За 90 дней системных занятий спортом происходят значительные изменения не только в физическом состоянии, но и в психологическом настрое, привычках и образе жизни. Этот сайт покажет вам путь трансформации и предоставит эффективный план тренировок.</p>
+    </section>
+
+    <section class="container">
+        <h2>Путь трансформации по месяцам</h2>
+        <div class="timeline">
+            <div class="month">
+                <div class="month-content">
+                    <h3>Первый месяц: Адаптация</h3>
+                    <p>Организм привыкает к нагрузкам, формируются новые нейронные связи, улучшается координация. Появляется базовая выносливость, уходит лишняя жидкость, улучшается осанка.</p>
+                    <ul>
+                        <li>Формирование привычки к тренировкам</li>
+                        <li>Улучшение сна и общего самочувствия</li>
+                        <li>Снижение уровня стресса</li>
+                        <li>Первые видимые изменения в тонусе мышц</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="month">
+                <div class="month-content">
+                    <h3>Второй месяц: Прогресс</h3>
+                    <p>Тело начинает активно меняться: увеличивается мышечная масса, снижается процент жира. Улучшаются силовые показатели и выносливость. Тренировки становятся более эффективными.</p>
+                    <ul>
+                        <li>Заметное увеличение энергии в течение дня</li>
+                        <li>Улучшение когнитивных функций</li>
+                        <li>Формирование спортивной фигуры</li>
+                        <li>Повышение самооценки и уверенности</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="month">
+                <div class="month-content">
+                    <h3>Третий месяц: Стабилизация</h3>
+                    <p>Достигается стабильный результат, тренировки становятся неотъемлемой частью жизни. Организм работает как отлаженный механизм, продолжается прогресс в силе и выносливости.</p>
+                    <ul>
+                        <li>Закрепление здоровых привычек</li>
+                        <li>Стабильно высокий уровень энергии</li>
+                        <li>Улучшение качества жизни в целом</li>
+                        <li>Готовность к новым спортивным вызовам</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>План тренировок</h2>
+        <div class="training-plan">
+                <div class="day">
+                    <h4>День 1: Верх тела</h4>
+                    <ul>
+                        <li>Бицепс: Подъем штанги на бицепс стоя 3 подхода по 10-15 повторений</li>
+                        <li>Подтягивания (или тяга верхнего блока) 3x8-12</li>
+                        <li>Тяга штанги в наклоне 4x10-12</li>
+                        <li>Махи гантелями 3x12-15</li>
+                    </ul>
+                </div>
+
+                <div class="day">
+                    <h4>День 2: Низ тела</h4>
+                    <ul>
+                        <li>Приседания со штангой 3 подхода по 12-15 повторений</li>
+                        <li>Выпады 3x10-12 на каждую ногу</li>
+                        <li>Ягодичный мостик 3x15-20</li>
+                        <li>Подъемы на носки 3x15-20</li>
+                    </ul>
+                </div>
+
+                <div class="day">
+                    <h4>День 3: Вверх тела и трицепс</h4>
+                    <ul>
+                        <li>Жим штанги лёжа 3 подхода по 12-15 повторений</li>
+                        <li>Жим штанги на скамье с наклоном 3x10-12</li>
+                        <li>Французский жим 3x15-20</li>
+                        <li>Разгибание руки с гантелью из-за головы 3x15-20</li>
+                    </ul>
+                </div>
+
+                <div class="day">
+                    <h4>День 4: Низ тела</h4>
+                    <ul>
+                        <li>Приседания со штангой 3 подхода по 12-15 повторений</li>
+                        <li>Выпады 3x10-12 на каждую ногу</li>
+                        <li>Ягодичный мостик 3x15-20</li>
+                        <li>Подъемы на носки 3x15-20</li>
+                    </ul>
+                </div>
+
+                <div class="day">
+                    <h4>День 5: Пресс и спина</h4>
+                    <ul>
+                        <li>Планка 3 подхода по 30-60 секунд</li>
+                        <li>Скручивания 3x15-20</li>
+                        <li>Подтягивания (или тяга верхнего блока): 3x8-12</li>
+                        <li>Тяга штанги в наклоне: 4x10-12</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Ожидаемые результаты через 3 месяца</h2>
+        <div class="results">
+            <div class="result-card">
+                <i>💪</i>
+                <h3>Физические изменения</h3>
+                <p>Увеличение мышечной массы на 2-4 кг, снижение жировой прослойки на 3-6%, улучшение осанки и рельефа тела</p>
+            </div>
+
+            <div class="result-card">
+                <i>❤️</i>
+                <h3>Здоровье</h3>
+                <p>Улучшение работы сердечно-сосудистой системы, нормализация давления, повышение иммунитета</p>
+            </div>
+
+            <div class="result-card">
+                <i>🧠</i>
+                <h3>Психическое состояние</h3>
+                <p>Снижение уровня стресса, улучшение качества сна, повышение уверенности в себе</p>
+            </div>
+
+            <div class="result-card">
+                <i>⚡</i>
+                <h3>Энергия</h3>
+                <p>Повышение общего уровня энергии, улучшение продуктивности в течение дня</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>2026 Проект "Что происходит с человеком за 3 месяца спортивной дисциплины напиши план тренировок"</p>
+            <p>Помните: перед началом любой тренировочной программы проконсультируйтесь с врачом 👽</p>
+            <p>Работу выполнил ученик 10А класса БОУ СОШ №3 Гурбанов Самир</p>
+                                        <p>Омск 2026</p>
+        </div>
+    </footer>
+</body>
+</html>
